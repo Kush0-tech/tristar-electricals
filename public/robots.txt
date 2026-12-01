@@ -1,7 +1,9 @@
 User-agent: *
 Allow: /
+# Googlebot needs this to render the home page content; it is marked noindex via X-Robots-Tag.
 Allow: /api/content
 Disallow: /admin
 Disallow: /api/
+Disallow: /reset
 
 Sitemap: https://tristar-electricals.vercel.app/sitemap.xml
