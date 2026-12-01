@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Allow: /api/content
+Disallow: /admin
+Disallow: /api/
+
+Sitemap: https://tristar-electricals.vercel.app/sitemap.xml
